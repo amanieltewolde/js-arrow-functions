@@ -1,6 +1,3 @@
-3.
-data una lista di consumi elettrici giornalieri in kWh, stampa ogni consumo. Usa console.warn per i consumi alti
-
 4.
 data una lista di nomi, trova solo quelli che hanno una lunghezza tra 3 e 5 caratteri
 

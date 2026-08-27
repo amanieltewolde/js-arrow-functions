@@ -18,3 +18,22 @@
 // // creare fx
 // const isNotPassedFirst = voti.find((voto) => voto <= 18);
 // console.log(isNotPassedFirst);
+
+// 3.
+// data una lista di consumi elettrici giornalieri in kWh, stampa ogni consumo. Usa console.warn per i consumi alti
+
+// const dailyConsumption = [2, 0.3, 0.5, 1.5, 1.7, 0.8];
+// console.table(dailyConsumption);
+
+// const checkConsumption = dailyConsumption.forEach((kwh) => {
+//     if(kwh > 1) {
+//         console.warn( 'Consumo alto: ' + kwh);
+//     } else if(kwh <1){
+
+//         console.log(kwh)
+//     } 
+// })
+
+
+
+
