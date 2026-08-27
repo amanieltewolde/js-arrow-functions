@@ -59,3 +59,11 @@
 // const moreThanOneWord = cities.some(city => city.includes(' '));
 
 // console.log(moreThanOneWord)
+
+// 7.
+// data una lista di calorie consumate, convertile in kJ
+// const kcalOut = [120, 21, 34, 58, 157, 98];
+// console.log(kcalOut);
+
+// const kJ = kcalOut.map(cal => cal * 4.184 );
+// console.log(kJ)

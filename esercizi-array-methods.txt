@@ -1,6 +1,3 @@
-7.
-data una lista di calorie consumate, convertile in kJ
-
 8.
 data una lista di ore lavorate ogni giorno della settimana, stampa per ogni giorno il tempo relativo lavorato, in minuti
 
