@@ -34,6 +34,12 @@
 //     } 
 // })
 
+// 4.
+// data una lista di nomi, trova solo quelli che hanno una lunghezza tra 3 e 5 caratteri
 
+// const asRomaPlayers = ['Svilar', 'Mancini', 'Malen', 'Dybala', 'Mora', 'Pisilli'];
 
+// console.table(asRomaPlayers);
 
+// const fewLetters = asRomaPlayers.filter(player => player.length >= 3 && player.length <=5);
+// console.log(fewLetters)

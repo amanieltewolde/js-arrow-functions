@@ -1,6 +1,3 @@
-4.
-data una lista di nomi, trova solo quelli che hanno una lunghezza tra 3 e 5 caratteri
-
 5.
 data una lista di parole, verifica che nessuna abbia un carattere maiuscolo
 
