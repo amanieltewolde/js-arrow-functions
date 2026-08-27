@@ -50,3 +50,12 @@
 // console.log(words)
 // const isAllLowercase = words.every(word => word === word.toLowerCase());
 // console.log(isAllLowercase)
+
+// 6.
+// data una lista di città, verifica se c'è qualche città composta da più parole (es. 'New York')
+// const cities = ['Roma', 'Buenos Aires', 'Medellin', 'Cali', 'Bogotà', 'Miami'];
+// console.log(cities);
+
+// const moreThanOneWord = cities.some(city => city.includes(' '));
+
+// console.log(moreThanOneWord)
