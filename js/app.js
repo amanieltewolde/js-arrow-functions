@@ -9,3 +9,12 @@
 // console.table(priceTag);
 // console.table(newPrice)
 // console.table(correctNewPrice)
+
+// 2.
+// data una lista di voti di esami, trova il primo esame non superato
+// creare array con voti
+// const voti = [25, 28, 30, 30, 23, 27, 17, 22];
+// console.table(voti)
+// // creare fx
+// const isNotPassedFirst = voti.find((voto) => voto <= 18);
+// console.log(isNotPassedFirst);
