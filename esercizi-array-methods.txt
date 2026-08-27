@@ -1,0 +1,42 @@
+2.
+data una lista di voti di esami, trova il primo esame non superato
+
+3.
+data una lista di consumi elettrici giornalieri in kWh, stampa ogni consumo. Usa console.warn per i consumi alti
+
+4.
+data una lista di nomi, trova solo quelli che hanno una lunghezza tra 3 e 5 caratteri
+
+5.
+data una lista di parole, verifica che nessuna abbia un carattere maiuscolo
+
+6.
+data una lista di città, verifica se c'è qualche città composta da più parole (es. 'New York')
+
+7.
+data una lista di calorie consumate, convertile in kJ
+
+8.
+data una lista di ore lavorate ogni giorno della settimana, stampa per ogni giorno il tempo relativo lavorato, in minuti
+
+9.
+data una lista di valutazioni (1-5 stelle), trova solo le recensioni con più di 4 stelle
+
+10.
+data una lista di stati di prenotazione ("confermata", "annullata", "in attesa"), trova la prima prenotazione annullata
+
+11.
+data una lista di test (true/false), verifica se sono stati tutti superati
+
+12.
+data una lista di temperature medie giornaliere, verifica se c'è almeno un giorno in cui la temperatura è andata sotto 0
+13.
+data una lista di voti in trentesimi, convertili in decimi
+
+14.
+data una lista di prezzi al supermercato, stampa ogni prezzo con l'IVA al 22% inclusa
+
+15.
+data una lista di punteggi di un test di selezione, trova i candidati con punteggio ≥ 70
+
+
