@@ -43,3 +43,10 @@
 
 // const fewLetters = asRomaPlayers.filter(player => player.length >= 3 && player.length <=5);
 // console.log(fewLetters)
+
+// 5.
+// data una lista di parole, verifica che nessuna abbia un carattere maiuscolo
+// const words = ['ciao', 'ferro', 'merce', 'favola', 'gelsomino', 'vernissage'];
+// console.log(words)
+// const isAllLowercase = words.every(word => word === word.toLowerCase());
+// console.log(isAllLowercase)
