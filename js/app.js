@@ -13,11 +13,15 @@
 // 2.
 // data una lista di voti di esami, trova il primo esame non superato
 // creare array con voti
-// const voti = [25, 28, 30, 30, 23, 27, 17, 22];
-// console.table(voti)
-// // creare fx
-// const isNotPassedFirst = voti.find((voto) => voto <= 18);
-// console.log(isNotPassedFirst);
+// const votiMario = [25, 28, 30, 30, 23, 27, 17, 22];
+// const votiHermilda = [23, 22, 30, 20, 28, 28, 15, 29];
+// console.table(votiMario);
+// console.table(votiHermilda);
+// // // creare fx
+
+// const isNotPassedFirst = voti => voti.find((voto) => voto < 18);
+// console.log(isNotPassedFirst(votiMario));
+// console.log(isNotPassedFirst(votiHermilda));
 
 // 3.
 // data una lista di consumi elettrici giornalieri in kWh, stampa ogni consumo. Usa console.warn per i consumi alti
@@ -67,3 +71,32 @@
 
 // const kJ = kcalOut.map(cal => cal * 4.184 );
 // console.log(kJ)
+
+// 8.******************************************
+// data una lista di ore lavorate ogni giorno della settimana, stampa per ogni giorno il tempo relativo lavorato, in minuti
+// const workHours = ['7', '6:30', '5:50', '8', '7:40', '6:50'];
+// const workHours = ['7:00', '6:30', '5:50', '8:00', '7:40', '6:50'];
+// console.log(workHours);
+
+
+// // const changeToMin = workHours => workHours.forEach((hour, i) => {
+// //         const [ore, minuti] = hour.split(':').map(Number);
+// //         const minutiTot = (ore * 60) + minuti;
+// //         console.log(`Giorno ${i + 1}: ${minutiTot} minuti`);
+// //         // return `Giorno ${i + 1}: ${minutiTot} minuti`;
+// // });
+
+// // changeToMin(workHours);
+
+// // modalità diversa per esecuzione esercizio 8 incompleta
+
+// const changeToMin = workHours => workHours.map((hour, i) => {
+//         const [ore, minuti] = hour.split(':').map(Number);
+//         const minutiTot = (ore * 60) + minuti;
+//         return `Giorno ${i + 1}: ${minutiTot} minuti`;
+// });
+
+// const worksHoursToMin = changeToMin(workHours);
+// console.log(worksHoursToMin);
+
+
