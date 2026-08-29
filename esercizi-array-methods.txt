@@ -1,6 +1,3 @@
-9.
-data una lista di valutazioni (1-5 stelle), trova solo le recensioni con più di 4 stelle
-
 10.
 data una lista di stati di prenotazione ("confermata", "annullata", "in attesa"), trova la prima prenotazione annullata
 

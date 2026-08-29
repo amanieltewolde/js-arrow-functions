@@ -100,3 +100,19 @@
 // console.log(worksHoursToMin);
 
 
+// 9.
+// data una lista di valutazioni (1-5 stelle), trova solo le recensioni con più di 4 stelle
+// const stars = [];
+
+
+// for (let i = 0; i < 10; i++) {
+//     let randomNumb = Math.floor(Math.random() * 5) +1;
+//         stars.push(randomNumb);
+// }
+
+// console.log(stars)
+
+// const findFiveStars = stars => stars.filter(star => star > 4);
+
+// const fiveStars = findFiveStars(stars);
+// console.log(fiveStars)
