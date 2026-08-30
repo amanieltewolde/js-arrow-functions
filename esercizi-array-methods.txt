@@ -1,6 +1,3 @@
-10.
-data una lista di stati di prenotazione ("confermata", "annullata", "in attesa"), trova la prima prenotazione annullata
-
 11.
 data una lista di test (true/false), verifica se sono stati tutti superati
 

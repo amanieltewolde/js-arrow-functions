@@ -116,3 +116,14 @@
 
 // const fiveStars = findFiveStars(stars);
 // console.log(fiveStars)
+
+// 10.
+// data una lista di stati di prenotazione ("confermata", "annullata", "in attesa"), trova la prima prenotazione annullata
+// const prenotazioni = ['confermata', 'annullata', 'in attesa'];
+// console.log(prenotazioni);
+
+// const checkDenied = prenotazioni => prenotazioni.find((stato) => stato === 'annullata');
+
+// const reservationDenied = checkDenied(prenotazioni);
+// console.log(reservationDenied);
+
