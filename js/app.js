@@ -127,3 +127,41 @@
 // const reservationDenied = checkDenied(prenotazioni);
 // console.log(reservationDenied);
 
+// 11.
+// data una lista di test (true/false), verifica se sono stati tutti superati
+
+// const testExam1 = [true, false, false, true, false, true, true];
+// const testExam2 = [true, true, true, true, true, true, true];
+// console.log(testExam1)
+// console.log(testExam2)
+
+// const checkResults = testExam => testExam.every((result) => result === true);
+
+// const exam1Passed = checkResults(testExam1);
+
+// if(exam1Passed) {
+//     console.log('testExam1: exam is passed');
+// } else {
+//     console.log('testExam1: exam is failed');
+// }
+
+// const exam2Passed = checkResults(testExam2);
+// if(exam2Passed) {
+//     console.log('testExam2: exam is passed');
+// } else {
+//     console.log('testExam2: exam is failed');
+// }
+
+// *******************Prova altra modalità ex 11 con if incompleta
+//     {
+//         if(result === true) {
+//             return `Your exam is passed`;
+//         } else if(result !== true) {
+//             return 'Your exam is failed';
+//         }
+
+// }
+
+
+// const resultExam2 = checkResults(testExam2);
+// console.log(resultExam2);
