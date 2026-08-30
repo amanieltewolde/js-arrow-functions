@@ -1,5 +1,3 @@
-12.
-data una lista di temperature medie giornaliere, verifica se c'è almeno un giorno in cui la temperatura è andata sotto 0
 13.
 data una lista di voti in trentesimi, convertili in decimi
 

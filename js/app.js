@@ -165,3 +165,17 @@
 
 // const resultExam2 = checkResults(testExam2);
 // console.log(resultExam2);
+
+// 12.
+// data una lista di temperature medie giornaliere, verifica se c'è almeno un giorno in cui la temperatura è andata sotto 0
+// const dailyTempC1 = [15, 12, 18, 22, 25];
+// console.log(dailyTempC1);
+// const dailyTempC2 = [-1, 2, 8, -2, 5];
+// console.log(dailyTempC2)
+// const underZero = dailyTemp => dailyTemp.some(t => t < 0);
+
+// const isTempC1UnderZero = underZero(dailyTempC1);
+// console.log(isTempC1UnderZero)
+
+// const isTempC2UnderZero = underZero(dailyTempC2);
+// console.log(isTempC2UnderZero);
