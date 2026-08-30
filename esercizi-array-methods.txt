@@ -1,6 +1,3 @@
-13.
-data una lista di voti in trentesimi, convertili in decimi
-
 14.
 data una lista di prezzi al supermercato, stampa ogni prezzo con l'IVA al 22% inclusa
 

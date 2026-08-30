@@ -179,3 +179,12 @@
 
 // const isTempC2UnderZero = underZero(dailyTempC2);
 // console.log(isTempC2UnderZero);
+
+// 13.
+// data una lista di voti in trentesimi, convertili in decimi
+// const votiMario30 = [21, 30, 28, 29, 30, 18, 15];
+// console.log(votiMario30)
+
+// const change30To10 = voti => voti.map(voto => (voto / 3).toFixed(0));
+// const votiMario10 = change30To10(votiMario30);
+// console.log(votiMario10);
