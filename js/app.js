@@ -188,3 +188,47 @@
 // const change30To10 = voti => voti.map(voto => (voto / 3).toFixed(0));
 // const votiMario10 = change30To10(votiMario30);
 // console.log(votiMario10);
+
+// 14.
+// data una lista di prezzi al supermercato, stampa ogni prezzo con l'IVA al 22% inclusa
+
+// const prezziSupermercato = [15.00, 24.34, 12.50, 21.40, 7.99];
+// console.log(prezziSupermercato);
+
+// // 14 A. Esecuzione creando un nuovo array
+// const prezziWithIva = prezziSupermercato => prezziSupermercato.map(prezzo => prezzo * 1.22);
+// const prezziSupermercatoConIva = prezziWithIva(prezziSupermercato);
+// console.log(prezziSupermercatoConIva)
+
+// 14 B. esecuzione rompendo il vecchio array e tirando fuori i valori aggiornati
+// const prezziWithIva = prezziSupermercato => prezziSupermercato.map(prezzo => {
+//     console.log('Il prezzo ' + (prezzo * 1.22).toFixed(2) + '€ è incluso di IVA al 22%');
+// });
+
+// prezziWithIva(prezziSupermercato);
+
+
+// 15.
+// data una lista di punteggi di un test di selezione, trova i candidati con punteggio ≥ 70
+
+// const candidati = [
+//     {nome:'Giannini I.', punteggio: 80},
+//     {nome:'Giulio D.', punteggio: 72},
+//     {nome:'Massimi A.', punteggio: 80},
+//     {nome:'Bellini C.', punteggio: 45},
+//     {nome:'Corona M.', punteggio: 68},
+//     {nome:'Felice V.', punteggio: 70},
+//     {nome:'Barusso M.', punteggio: 69}
+// ];
+
+// console.table(candidati);
+
+// const checkPassed = candidati=> candidati.filter(candidato => candidato.punteggio >= 70);
+
+// const candidatePassed = checkPassed(candidati);
+// console.table(candidatePassed);
+
+
+
+
+
